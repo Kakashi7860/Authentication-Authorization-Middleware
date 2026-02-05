@@ -40,5 +40,5 @@ app.get("/adminDashboard",checkAdmin,(req,res)=>{
 app.listen(9000,()=>{
     console.log("server is ruuning")
 })
-
-//
+//Authentication = LOGIN
+////Authorization Middleware = PERMISSION
